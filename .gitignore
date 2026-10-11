@@ -1,0 +1,45 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# Environment configurations & secrets
+.env
+.env.local
+.env.*.local
+*.env
+
+# Streamlit config / cache
+.streamlit/secrets.toml
+
+# Vector stores & temporary uploads
+data/vectors/
+data/cache/
+uploads/
+temp_uploads/
+*.tmp
+*.log
+
+# Operating System files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
